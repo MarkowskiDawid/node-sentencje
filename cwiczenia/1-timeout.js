@@ -1,4 +1,4 @@
-const czas = 3000;
+const czas = 0;
 
 console.log('Poczatek skryptu...');
 
