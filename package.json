@@ -10,5 +10,5 @@
   "keywords": [],
   "author": "Dawid Markowski",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "module"
 }
